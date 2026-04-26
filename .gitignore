@@ -1,0 +1,21 @@
+# .NET Standard Gitignore
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE Settings
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# Project specific exclusions
+*.md
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db

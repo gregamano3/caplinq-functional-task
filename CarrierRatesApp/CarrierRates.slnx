@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CarrierRates.Api/CarrierRates.Api.csproj" />
+  <Project Path="CarrierRates.Core/CarrierRates.Core.csproj" />
+  <Project Path="CarrierRates.Infrastructure/CarrierRates.Infrastructure.csproj" />
+  <Project Path="CarrierRates.Tests/CarrierRates.Tests.csproj" />
+</Solution>

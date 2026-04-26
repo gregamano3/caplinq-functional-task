@@ -1,0 +1,50 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CarrierRatesApp", "CarrierRatesApp", "{B3DD5691-C3E1-CEDE-B1A7-5901D36FB73D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarrierRates.Api", "CarrierRatesApp\CarrierRates.Api\CarrierRates.Api.csproj", "{47380234-784F-E10F-986F-A86C26C3280B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarrierRates.Core", "CarrierRatesApp\CarrierRates.Core\CarrierRates.Core.csproj", "{A7371656-02AC-BDE2-533C-7CFCAB203113}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarrierRates.Infrastructure", "CarrierRatesApp\CarrierRates.Infrastructure\CarrierRates.Infrastructure.csproj", "{0EA2B369-53C0-B536-BBE2-F0F8AF456FA9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarrierRates.Tests", "CarrierRatesApp\CarrierRates.Tests\CarrierRates.Tests.csproj", "{67C4403C-70DE-ADAF-D049-FCED294E2D7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47380234-784F-E10F-986F-A86C26C3280B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47380234-784F-E10F-986F-A86C26C3280B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47380234-784F-E10F-986F-A86C26C3280B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47380234-784F-E10F-986F-A86C26C3280B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7371656-02AC-BDE2-533C-7CFCAB203113}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7371656-02AC-BDE2-533C-7CFCAB203113}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7371656-02AC-BDE2-533C-7CFCAB203113}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7371656-02AC-BDE2-533C-7CFCAB203113}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EA2B369-53C0-B536-BBE2-F0F8AF456FA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EA2B369-53C0-B536-BBE2-F0F8AF456FA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EA2B369-53C0-B536-BBE2-F0F8AF456FA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EA2B369-53C0-B536-BBE2-F0F8AF456FA9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67C4403C-70DE-ADAF-D049-FCED294E2D7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67C4403C-70DE-ADAF-D049-FCED294E2D7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67C4403C-70DE-ADAF-D049-FCED294E2D7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67C4403C-70DE-ADAF-D049-FCED294E2D7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{47380234-784F-E10F-986F-A86C26C3280B} = {B3DD5691-C3E1-CEDE-B1A7-5901D36FB73D}
+		{A7371656-02AC-BDE2-533C-7CFCAB203113} = {B3DD5691-C3E1-CEDE-B1A7-5901D36FB73D}
+		{0EA2B369-53C0-B536-BBE2-F0F8AF456FA9} = {B3DD5691-C3E1-CEDE-B1A7-5901D36FB73D}
+		{67C4403C-70DE-ADAF-D049-FCED294E2D7D} = {B3DD5691-C3E1-CEDE-B1A7-5901D36FB73D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6972A2A3-3DD2-42EB-9D98-763AC122712D}
+	EndGlobalSection
+EndGlobal
