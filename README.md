@@ -10,8 +10,8 @@ A robust, production-ready .NET 8 Web API that aggregates shipping rates from mu
 ### Installation & Running
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
-   cd <repository-directory>
+   git clone https://github.com/gregamano3/caplinq-functional-task
+   cd caplinq-functional-task
    ```
 
 2. **Run the application**:
